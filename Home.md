@@ -28,7 +28,7 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 4- Instalar ROS Indigo:
 
  - Seguir los de 2.1 a 2.5 en: http://wiki.ros.org/indigo/Installation/UbuntuARM#Ubuntu_ARM_install_of_ROS_Indigo
- - [Work in progress] En este punto hay un error de "unmet dependencies" de paquetes de ROS que hay que revisar para poder seguir adelante...
+ - [Work in progress] En el punto 2.5 al querer ejecutar la instalación de **ros-indigo-ros-base** ocurre un error de "unmet dependencies" de paquetes de ROS que hay que revisar para poder seguir adelante...
 
 
 
