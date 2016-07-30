@@ -25,5 +25,10 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
  
  Nota: La clave debe ser cambiada la ingresar por primera vez. En este caso se utilizó "raspberry"
 
-4- Instalar ROS Indigo siguiendo los pasos de: http://wiki.ros.org/indigo/Installation/UbuntuARM#Ubuntu_ARM_install_of_ROS_Indigo
+4- Instalar ROS Indigo:
+
+ - Seguir los de 2.1 a 2.5 en: http://wiki.ros.org/indigo/Installation/UbuntuARM#Ubuntu_ARM_install_of_ROS_Indigo
+ - [Work in progress] En este punto hay un error de "unmet dependencies" de paquetes de ROS que hay que revisar para poder seguir adelante...
+
+
 
