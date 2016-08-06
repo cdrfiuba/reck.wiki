@@ -27,7 +27,7 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 
 4- Instalar ROS Kinetic:
 
- - Seguir instrucciones en: http://wiki.ros.org/Installation/UbuntuARM
+ Instrucciones: http://wiki.ros.org/Installation/UbuntuARM
 
  - El punto 1.1 "Configure your Ubuntu repositories" debería estar correctamente hecho sin que haya que cambiar nada.
 
@@ -39,4 +39,11 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 
  - Ejecutar el paso 1.8 que instala una herramienta separada, utilizada para instalar paquetes de ROS, `apt-get install python-rosinstall`.
 
+ - Instalar el sistema de building de ROS, el cual permite luego poder tener paquetes y compilarlos: `apt install catkin`
+
+5- Generar un workspace para contener los paquetes ROS creados:
+
+ Instrucciones: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
+
+ - Seguir los pasos en el punto 3 de las intrucciones "Create a ROS Workspace". En este caso se utilizó como nombre del workspace "ros_ws".
 
