@@ -33,9 +33,6 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 
  - Seguir los pasos 1.2 "Setup your sources.list" y 1.3 "Set up your keys".
 
- - En el paso 1.4 hacer update de los repositorios:
-     `apt-get update` 
-   y luego instalar el paquete base de ROS:
-     `apt-get install ros-kinetic-ros-base`
+ - En el paso 1.4 hacer update de los repositorios ejecutando `apt-get update` y luego instalar el paquete base de ROS ejecutando `apt-get install ros-kinetic-ros-base`.
 
 
