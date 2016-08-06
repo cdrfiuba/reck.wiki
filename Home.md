@@ -14,7 +14,7 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 
 ## Setup ROS raspberry PI
 
-1- Bajar imagen de Ubuntu 14.04 para rpi 2: https://wiki.ubuntu.com/ARM/RaspberryPi
+1- Bajar imagen de Ubuntu 16.04 para rpi 2: https://wiki.ubuntu.com/ARM/RaspberryPi
 
 2- Seguir los pasos para copiar imagen a la tarjeta SD
 
@@ -25,10 +25,11 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
  
  Nota: La clave debe ser cambiada la ingresar por primera vez. En este caso se utilizó "raspberry"
 
-4- Instalar ROS Indigo:
+4- Instalar ROS Kinetic:
 
- - Seguir los de 2.1 a 2.5 en: http://wiki.ros.org/indigo/Installation/UbuntuARM#Ubuntu_ARM_install_of_ROS_Indigo
- - [Work in progress] En el punto 2.5 al querer ejecutar la instalación de **ros-indigo-ros-base** ocurre un error de "unmet dependencies" de paquetes de ROS que hay que revisar para poder seguir adelante...
-
+ - Seguir instrucciones en: http://wiki.ros.org/Installation/UbuntuARM
+ - El punto 1.1 "Configure your Ubuntu repositories" debería estar correctamente hecho sin que haya que cambiar nada.
+ - Seguir los pasos 1.2 "Setup your sources.list" y 1.3 "Set up your keys".
+ - En el paso 1.4 hacer update de los repositorios con "apt-get update" y luego instalar el paquete base "apt-get install ros-kinetic-ros-base".
 
 
