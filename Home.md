@@ -35,4 +35,8 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 
  - En el paso 1.4 hacer update de los repositorios ejecutando `apt-get update` y luego instalar el paquete base de ROS ejecutando `apt-get install ros-kinetic-ros-base`.
 
+ - Seguir los pasos 1.5 y 1.6 relacionados con el setup de entorno necesario para poder ejecutar los comandos de ROS en el sistema.
+
+ - Ejecutar el paso 1.8 que instala una herramienta separada, utilizada para instalar paquetes de ROS, `apt-get install python-rosinstall`.
+
 
