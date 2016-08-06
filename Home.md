@@ -28,8 +28,14 @@ Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
 4- Instalar ROS Kinetic:
 
  - Seguir instrucciones en: http://wiki.ros.org/Installation/UbuntuARM
+
  - El punto 1.1 "Configure your Ubuntu repositories" debería estar correctamente hecho sin que haya que cambiar nada.
+
  - Seguir los pasos 1.2 "Setup your sources.list" y 1.3 "Set up your keys".
- - En el paso 1.4 hacer update de los repositorios con "apt-get update" y luego instalar el paquete base "apt-get install ros-kinetic-ros-base".
+
+ - En el paso 1.4 hacer update de los repositorios:
+     `apt-get update` 
+   y luego instalar el paquete base de ROS:
+     `apt-get install ros-kinetic-ros-base`
 
 
