@@ -8,8 +8,7 @@ Robot Eyes Caterpillar Kinect
 
 ## Estructura
 
-Ideas para armar orugas: http://www.rctankcombat.com/articles/track-systems/
-
+[[Sistema de Tracción|Sistema-de-tracción]]
 
 
 ## Setup ROS raspberry PI
