@@ -56,5 +56,14 @@ Para poder utilizar los paquetes de ROS creados por el usuario hay que hacer "so
 
  - source devel/setup.bash
 
+Se puede ver que esté todo correctamente configurado ejecutando:
+
+ - echo $ROS_PACKAGE_PATH
+
+Y el resultado debería verse parecido a:
+
+/home/youruser/yourworkspace/src:/opt/ros/kinetic/share:/opt/ros/kinetic/stacks
+
+
 
  
