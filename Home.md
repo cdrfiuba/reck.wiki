@@ -64,6 +64,12 @@ Y el resultado debería verse parecido a:
 
 /home/youruser/yourworkspace/src:/opt/ros/kinetic/share:/opt/ros/kinetic/stacks
 
+7- Crear paquetes:
+
+Además de los paquetes de ROS que vienen con el sistema, la idea es que uno pueda desarrollar paquetes nuevos para cosas específicas del proyecto, o para dar soporte a un nuevo componente, como puede ser un nuevo tipo de sensor. Para esto puede seguirse el siguiente tutorial:
+
+ - http://wiki.ros.org/ROS/Tutorials/CreatingPackage
+
 
 
  
