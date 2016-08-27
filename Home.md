@@ -46,3 +46,15 @@ Robot Eyes Caterpillar Kinect
 
  - Seguir los pasos en el punto 3 de las intrucciones "Create a ROS Workspace". En este caso se utilizó como nombre del workspace "ros_ws".
 
+6- Tener el entorno correctamente configurado:
+
+Para que ROS funcione de manera adecuada hay que indicar a dónde deben ir a buscarse en el sistema los componentes que ROS necesita para funcionar. Para eso podemos agregar al archivo de ".bashrc", que es el archivo de configuración de todo el entorno de trabajo de nuestra sesión en la terminal, la línea:
+
+ - source /opt/ros/kinetic/setup.bash
+
+Para poder utilizar los paquetes de ROS creados por el usuario hay que hacer "source" en workspace creado previamente, ejecutando:
+
+ - source devel/setup.bash
+
+
+ 
