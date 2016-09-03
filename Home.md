@@ -38,7 +38,7 @@ Robot Eyes Caterpillar Kinect
 
  - Ejecutar el paso 1.8 que instala una herramienta separada, utilizada para instalar paquetes de ROS, `apt-get install python-rosinstall`.
 
- - Instalar el sistema de building de ROS, el cual permite luego poder tener paquetes y compilarlos: `apt install catkin`
+ - Instalar el sistema de building de ROS, el cual permite luego poder tener paquetes y compilarlos: `apt-get install catkin`
 
 5- Generar un workspace para contener los paquetes ROS creados:
 
