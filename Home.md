@@ -70,6 +70,8 @@ Además de los paquetes de ROS que vienen con el sistema, la idea es que uno pue
 
  - http://wiki.ros.org/ROS/Tutorials/CreatingPackage
 
+8- Instalar componentes para usar la Kinect:
 
-
- 
+- El driver típico llamado openni no funciona correctamente en la rpi con la Kinect.
+- Para interfacear con la kinect instalar los componentes relacionados con freenect (http://wiki.ros.org/freenect_launch):
+  `apt-get install ros-kinetic-freenect-camera ros-kinetic-freenect-launch ros-kinetic-freenect-stack ros-kinetic-libfreenect`
