@@ -9,7 +9,7 @@ http://www.instructables.com/id/How-to-make-custom-and-strong-tank-tracks-for-ve
 
 Bosquejos
 
-![Ideas](https://raw.githubusercontent.com/wiki/cdrfiuba/reck/images/ideas-orguas2.jpg)
+![Ideas](https://raw.githubusercontent.com/wiki/cdrfiuba/reck/images/ideas-orguas1.jpg)
 
 ![Ideas](https://raw.githubusercontent.com/wiki/cdrfiuba/reck/images/ideas-orugas2.jpg)
 
